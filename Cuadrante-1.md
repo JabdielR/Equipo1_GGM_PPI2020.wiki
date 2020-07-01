@@ -1,5 +1,13 @@
-Diagrama de espinas 
-Validaciones
-Historias de usuario
-Formales 
-No informales
+# BioSolar
+
+## Diagrama de espina
+
+![](https://github.com/JabdielR/BioSolar/blob/master/EspinaDia.png?raw=true)
+
+## Situación 
+Actualmente la evolución de la tecnología en los teléfonos móviles ha dado pasos gigantes, pero lamentablemente su carga se puede volver obsoleta cuando se está aislado de la sociedad moderna. El pequeño grupo de teléfonos celulares top, es verdad que tienen una batería considerable, pero su sistema de carga es el mismo que el Dyna-Trac de Motorola en 1973, el primer teléfono celular en la historia, su cargador se conectaba a un toma corriente, y este mismo sistema de carga se sigue usando en la actualidad ignorando factores como estar lejos de una zona urbana, teniendo problemas tempranos de carga y la imposibilidad de conectar el teléfono a un toma corriente, esto genera muchos problemas que limitan un completo uso del móvil y en efecto problemas de comunicación. 
+
+## Interesados 
+
+
+ 
