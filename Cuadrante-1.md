@@ -9,5 +9,7 @@ Actualmente la evolución de la tecnología en los teléfonos móviles ha dado p
 
 ## Interesados 
 
+Los interesados son principalmente, personas que tienen aspiraciones a viajar a lugares aislados, donde no hay la posibilidad de conectar el celular a un tomacorriente, sin embargo la sociedad consumista que esté interesada en el producto independientemente de su necesidad podrá adquirir el cargador, siendo estas clientes los de menor interés. Los mas interesados son: Viajeros de todo tipo, Personas aisladas de la sociedad moderna. 
+
 
  
