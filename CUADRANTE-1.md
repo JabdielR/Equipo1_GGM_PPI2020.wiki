@@ -14,6 +14,8 @@ Los interesados son principalmente, personas que tienen aspiraciones a viajar a 
 ## Visión
 La limitación de carga en los móviles no será un problema, el uso de energía libre en los teléfonos dejara a un lado los cargadores convencionales que en la actualidad se siguen usando como principal sistema de carga, esto permitirá dar un impacto que cambiara la industria de los teléfonos móviles y en todo dispositivo que use un sistema de carga por cable, promoviendo un nivel masivo de uso de energía renovable, también rebajara el alto consumo de energía que se transforma en los hogares de todo el mundo, siendo la causa que millones de personas no carguen sus celulares en los toma corrientes, tendrá un efecto muy amigable en el medio ambiente, rebajando la producción de energía en las plantas nucleares. 
 
+
+
  
 
  
