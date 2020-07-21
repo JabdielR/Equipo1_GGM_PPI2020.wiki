@@ -5,7 +5,7 @@ BioSolar es un proyecto de software cuyo interés es el monitoreo y control de e
 
 ## Diagrama de espina
 
-![](https://github.com/JabdielR/BioSolar/blob/master/Diagrama.png?raw=true)
+![](https://github.com/JabdielR/BioSolar/blob/master/EspinaPescado.png?raw=true)
 
 ***
 
