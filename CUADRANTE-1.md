@@ -13,6 +13,8 @@ BioSolar es un proyecto de software cuyo interés es el monitoreo y control de e
 ## Situación 
 En la modernidad actual el software controlador de energía en dispositivos móviles no cuenta con la tecnología requerida para mantener al usuario informado y pendiente sobre los cambios y evolución de su batería en tiempo real, haciéndolo insuficiente a la hora de dar información detallada de la energía en general como, factores de durabilidad, (tiempo estimado de carga), estadísticas de consumo en las aplicaciones en primer y segundo plano, sugerencias de uso del dispositivo para un mayor rendimiento de la batería.
 
+Deficiencia en la información de la batería.
+
 ***
 
 
