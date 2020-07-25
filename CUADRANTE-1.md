@@ -5,8 +5,7 @@ BioSolar es un proyecto de software cuyo interés es el monitoreo y control de e
 
 ## Diagrama de espina
 
-![](https://github.com/JabdielR/BioSolar/blob/master/EspinaPescado.png?raw=true)
-
+![](https://github.com/JabdielR/BioSolar/blob/master/Diagrama.png?raw=true)
 ***
 
 
@@ -25,7 +24,7 @@ Los interesados son principalmente, personas que tienen aspiraciones a viajar a 
 
 
 ## Visión
-Ser el más eficiente y completo software de control de carga en dispositivos móviles.
+Ser el más eficiente y completo software de control de carga en dispositivos móviles, permitiéndole a los usuarios no solo estar informados de la evolución de su batería, sino también tener un mayor control sobre esta.
 
 ***
  
