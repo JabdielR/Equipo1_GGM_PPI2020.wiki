@@ -21,6 +21,7 @@ Deficiencia en la información de la batería.
 
 Los interesados son principalmente, personas que tienen aspiraciones a viajar a lugares aislados como, desiertos, el campo, islas no pobladas ni modernizadas(vírgenes) donde por lo general no hay o escasea mucho una fuente de energía donde abastecer en dispositivo, aquí es mucho más importante un monitoreo constante de la batería para un uso más eficiente.
 ***
+![](https://github.com/JabdielR/BioSolar/blob/master/Identificacion.png?raw=true)
 
 ## Visión general
 Ser el más eficiente y completo software de control de carga en dispositivos móviles, permitiéndoles a los usuarios no solo estar informados de la evolución de su batería, sino también tener un mayor control sobre esta.
