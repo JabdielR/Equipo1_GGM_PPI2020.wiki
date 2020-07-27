@@ -23,8 +23,11 @@ Los interesados son principalmente, personas que tienen aspiraciones a viajar a 
 ***
 ![](https://github.com/JabdielR/BioSolar/blob/master/Identificacion.png?raw=true)
 ***
+![](https://github.com/JabdielR/BioSolar/blob/master/Cuadro1.png?raw=true)
 ***
+![](https://github.com/JabdielR/BioSolar/blob/master/Cuadro2.png?raw=true)
 ***
+![](https://github.com/JabdielR/BioSolar/blob/master/Cuadro3.png?raw=true)
 
 
 ## Visión general
