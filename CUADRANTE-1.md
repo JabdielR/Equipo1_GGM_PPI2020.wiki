@@ -15,8 +15,6 @@ En la modernidad actual el software controlador de energía en dispositivos móv
 Deficiencia en la información de la batería.
 
 ***
-
-
 ## Interesados 
 
 Los interesados son principalmente, personas que tienen aspiraciones a viajar a lugares aislados como, desiertos, el campo, islas no pobladas ni modernizadas(vírgenes) donde por lo general no hay o escasea mucho una fuente de energía donde abastecer en dispositivo, aquí es mucho más importante un monitoreo constante de la batería para un uso más eficiente.
@@ -40,4 +38,6 @@ Es un Servicio para Usuarios que deseen tener mayor control de su batería en di
 ***
 ![](https://github.com/JabdielR/BioSolar/blob/master/Tablero.png?raw=true)
  
-
+***
+## Validación de usuarios
+![](https://github.com/JabdielR/BioSolar/blob/master/Validacion.png?raw=true)
