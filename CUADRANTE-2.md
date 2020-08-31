@@ -46,9 +46,7 @@ El producto solo esta disponible en su tienda oficial, la cual solo hace envíos
 Lo haría mas asequible para la comunidad internacional.
 
 ***
-# Mapa
 
-![](https://github.com/JabdielR/BioSolar/blob/master/104418686_267190401040040_1812826887050355309_n.png?raw=true)
 
 ***
 
