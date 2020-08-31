@@ -21,7 +21,7 @@ Es necesario una notificación que nos diga que el celular ya está cargado. La 
 
 ### ROL: 
 #### Cliente
-###NECESIDAD: 
+### NECESIDAD: 
 #### Aplicación móvil 
 No tiene mucho sentido que el software controlador del cargador se maneje desde una aplicación web, es cierto que cumple con sus funciones, sin embargo, se necesita internet para manejarla, es necesario que desarrollen la aplicación móvil, porque el cargador es del móvil.
 ### FINALIDAD:
@@ -49,4 +49,7 @@ Lo haría mas asequible para la comunidad internacional.
 # Mapa
 
 ![](https://github.com/JabdielR/BioSolar/blob/master/104418686_267190401040040_1812826887050355309_n.png?raw=true)
+
+***
+
 
