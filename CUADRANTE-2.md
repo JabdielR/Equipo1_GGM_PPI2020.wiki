@@ -46,6 +46,8 @@ El producto solo esta disponible en su tienda oficial, la cual solo hace envíos
 Lo haría mas asequible para la comunidad internacional.
 
 ***
+## Validación de usuarios
+![](https://github.com/JabdielR/Equipo1_GGM_PPI2020/blob/master/Validaci%C3%B3n%20De%20Usuario.png?raw=true)
 
 
 ***
