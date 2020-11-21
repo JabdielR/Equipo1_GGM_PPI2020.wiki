@@ -13,4 +13,4 @@ https://drive.google.com/file/d/1Myg8JZu-H-Hg66DYINWu2x7z06Vuacw9/view?usp=shari
 ***
 ***
 ## Modelo relacional
-
+![](https://github.com/JabdielR/Equipo1_GGM_PPI2020/blob/master/Imagenes/Modelo-relacional%20(1).png?raw=true)
